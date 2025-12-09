@@ -1,0 +1,92 @@
+/* src/app/header/header.css */
+
+:host {
+  display: block;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 0.75rem 1.5rem;
+  color: white;
+}
+
+.navbar .brand-logo {
+  color: white;
+  text-decoration: none;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.navbar-menu {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-menu .nav-item a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar-menu .nav-item a:hover,
+.navbar-menu .nav-item a.active {
+  background-color: #555;
+  color: #fff;
+}
+
+.navbar-actions .btn {
+  margin-left: 0.75rem;
+  padding: 0.45rem 0.9rem;
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar-actions .btn:hover {
+  background-color: white;
+  color: #333;
+}
+
+/* Responsive styling — stack menu on smaller screens */
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar-menu {
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+  }
+
+  .navbar-menu .nav-item {
+    width: 100%;
+    text-align: left;
+  }
+
+  .navbar-menu .nav-item a {
+    display: block;
+    padding: 0.75rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .navbar-actions {
+    margin-top: 0.75rem;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    gap: 0.5rem;
+  }
+}

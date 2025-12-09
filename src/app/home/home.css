@@ -1,0 +1,19 @@
+.home-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+/* Image styling */
+.home-container img {
+  width: 200px;       /* Adjust width as needed */
+  height: auto;       /* Keeps image aspect ratio */
+  margin: 20px 0;     /* Space around image */
+  border-radius: 8px; /* Optional: rounded corners */
+}

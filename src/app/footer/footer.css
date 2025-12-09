@@ -1,0 +1,57 @@
+/* src/app/footer/footer.css */
+
+footer.site-footer {
+  background-color: #333;
+  color: white;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+footer.site-footer .footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+footer.site-footer .footer-brand .brand-logo {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer.site-footer .footer-menu {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+footer.site-footer .footer-menu li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+footer.site-footer .footer-menu li a:hover {
+  color: #ddd;
+}
+
+footer.site-footer .footer-copy {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-top: 0.75rem;
+}
+
+/* Optionally: make footer stick to bottom if content is short */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+main {
+  flex: 1;
+}

@@ -1,0 +1,13 @@
+.about-container {
+  text-align: center;
+  margin: 50px auto;
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+}
+
+.about-image {
+  width: 300px;
+  height: auto;
+  margin: 20px 0;
+  border-radius: 8px;
+}

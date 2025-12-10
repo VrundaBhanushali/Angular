@@ -1,92 +1,76 @@
-/* src/app/header/header.css */
-
-:host {
-  display: block;
+/* Header styling */
+.site-header {
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 12px 0;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
 }
 
+/* Navbar container */
 .navbar {
+  width: 90%;
+  margin: auto;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  background-color: #333;
-  padding: 0.75rem 1.5rem;
-  color: white;
+  justify-content: space-between;
 }
 
-.navbar .brand-logo {
-  color: white;
-  text-decoration: none;
-  font-size: 1.6rem;
+/* Brand logo */
+.brand-logo {
+  font-size: 24px;
   font-weight: bold;
+  text-decoration: none;
+  color: #fff;
 }
 
+.brand-logo:hover {
+  opacity: 0.8;
+}
+
+/* Menu list */
 .navbar-menu {
-  list-style: none;
   display: flex;
-  gap: 1.5rem;
+  list-style: none;
+  gap: 25px;
   margin: 0;
   padding: 0;
 }
 
-.navbar-menu .nav-item a {
-  color: white;
-  text-decoration: none;
-  padding: 0.5rem 0.75rem;
-  border-radius: 4px;
-  transition: background-color 0.3s, color 0.3s;
-}
-
-.navbar-menu .nav-item a:hover,
-.navbar-menu .nav-item a.active {
-  background-color: #555;
+/* Menu links */
+.navbar-menu a {
   color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  padding-bottom: 4px;
+  transition: 0.3s;
 }
 
-.navbar-actions .btn {
-  margin-left: 0.75rem;
-  padding: 0.45rem 0.9rem;
-  background-color: transparent;
-  border: 1px solid white;
-  color: white;
-  border-radius: 4px;
-  cursor: pointer;
-  transition: background-color 0.3s, color 0.3s;
+/* Hover effect */
+.navbar-menu a:hover {
+  color: #4dabf7;
 }
 
-.navbar-actions .btn:hover {
-  background-color: white;
-  color: #333;
+/* Active route highlight */
+.active {
+  border-bottom: 2px solid #4dabf7;
+  color: #4dabf7 !important;
 }
 
-/* Responsive styling — stack menu on smaller screens */
-@media screen and (max-width: 768px) {
+/* Right side actions area */
+.navbar-actions {
+  display: flex;
+  gap: 15px;
+}
+
+/* Responsive for mobiles */
+@media (max-width: 768px) {
   .navbar {
     flex-direction: column;
-    align-items: flex-start;
+    gap: 10px;
   }
 
   .navbar-menu {
-    flex-direction: column;
-    width: 100%;
-    gap: 0;
-  }
-
-  .navbar-menu .nav-item {
-    width: 100%;
-    text-align: left;
-  }
-
-  .navbar-menu .nav-item a {
-    display: block;
-    padding: 0.75rem 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
-  }
-
-  .navbar-actions {
-    margin-top: 0.75rem;
-    width: 100%;
-    display: flex;
-    justify-content: flex-start;
-    gap: 0.5rem;
+    gap: 15px;
   }
 }

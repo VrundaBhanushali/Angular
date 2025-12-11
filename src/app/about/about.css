@@ -1,13 +1,158 @@
-.about-container {
-  text-align: center;
-  margin: 50px auto;
-  font-family: Arial, sans-serif;
-  max-width: 800px;
+/* Base Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.about-image {
-  width: 300px;
-  height: auto;
-  margin: 20px 0;
-  border-radius: 8px;
+.about-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 0;
+  flex: 1;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.about-hero {
+  text-align: center;
+  background: #f0f9f4;
+  padding: 40px 20px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+
+.about-hero h1 {
+  font-size: 2.5rem;
+  color: #2c7a7b;
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Mission Section */
+.mission {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.mission h2 {
+  font-size: 2rem;
+  color: #2c7a7b;
+  margin-bottom: 15px;
+}
+
+.mission p {
+  width: 80%;
+  margin: auto;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Who We Are */
+.who-we-are {
+  margin-bottom: 50px;
+}
+
+.who-we-are h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #2c7a7b;
+  margin-bottom: 30px;
+}
+
+.about-content {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.about-content .about-image {
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.about-content .text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.about-content .text p {
+  margin-bottom: 15px;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* Values Section */
+.values {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.values h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #2c7a7b;
+}
+
+.value-boxes {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.value-item {
+  background: #f7fafc;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1 1 250px;
+  max-width: 300px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.value-item h3 {
+  margin-bottom: 10px;
+  color: #2c7a7b;
+  font-size: 1.3rem;
+}
+
+.value-item p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.value-item:hover {
+  transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px 0;
+  background: #f0f9f4;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 2rem;
+  }
+
+  .mission h2,
+  .who-we-are h2,
+  .values h2 {
+    font-size: 1.75rem;
+  }
 }

@@ -1,0 +1,78 @@
+.settings-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.settings-title {
+  text-align: center;
+  font-size: 1.9rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Profile and preferences sections */
+.profile-section,
+.preferences-section {
+  margin-bottom: 25px;
+}
+
+.profile-section h3,
+.preferences-section h3 {
+  font-size: 1.3rem;
+  color: #34495e;
+  margin-bottom: 12px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.form-group label {
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+  color: #444;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"] {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.98rem;
+  color: #444;
+}
+
+/* Save button */
+.save-section {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.save-btn {
+  padding: 12px 26px;
+  background-color: #2980b9;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.save-btn:hover {
+  background-color: #1f618d;
+}

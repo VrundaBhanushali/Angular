@@ -1,0 +1,86 @@
+/* Profile Page Container */
+.profile-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  font-family: Arial, sans-serif;
+  color: #333;
+  text-align: center;
+}
+
+/* Header with Name and Image */
+.profile-header {
+  margin-bottom: 25px;
+}
+
+.profile-image {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #3498db;
+  margin-bottom: 12px;
+}
+
+.profile-name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1d3557;
+}
+
+.profile-speciality {
+  font-size: 1rem;
+  color: #4a5568;
+  margin-top: 4px;
+}
+
+/* Info Sections */
+.profile-info {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.info-group {
+  margin-bottom: 18px;
+  padding: 0 12px;
+}
+
+.info-group h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #2c3e50;
+  border-bottom: 2px solid #e0e7ff;
+  padding-bottom: 6px;
+}
+
+.info-group p {
+  margin-bottom: 6px;
+  line-height: 1.5;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.info-group ul {
+  list-style: disc;
+  margin-left: 18px;
+}
+
+.info-group li {
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Better readability on small screens */
+@media (max-width: 500px) {
+  .profile-image {
+    width: 120px;
+    height: 120px;
+  }
+  .profile-name {
+    font-size: 1.6rem;
+  }
+}

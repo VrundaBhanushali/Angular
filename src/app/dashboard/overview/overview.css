@@ -1,0 +1,191 @@
+/* ----------------------------------------- */
+/*            MAIN OVERVIEW WRAPPER          */
+/* ----------------------------------------- */
+.overview-container {
+  max-width: 1000px;
+  margin: 45px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f0f0f0;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* ----------------------------------------- */
+/*               HEADER SECTION              */
+/* ----------------------------------------- */
+.overview-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.overview-header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1d3557;
+}
+
+.overview-header p {
+  color: #4a5568;
+  margin-top: 6px;
+  font-size: 1.05rem;
+}
+
+/* ----------------------------------------- */
+/*              SUMMARY CARDS                */
+/* ----------------------------------------- */
+.summary-section {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.summary-card {
+  flex: 1;
+  background: #f0f7ff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #dbe9ff;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 120, 255, 0.18);
+}
+
+.summary-card h3 {
+  color: #1e3a8a;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.summary-number {
+  margin-top: 8px;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+/* ----------------------------------------- */
+/*             RECENT ACTIVITIES             */
+/* ----------------------------------------- */
+.activities {
+  margin-top: 20px;
+}
+
+.activities h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1d3557;
+  margin-bottom: 16px;
+}
+
+.activity-list {
+  list-style: none;
+  padding: 0;
+  border-radius: 10px;
+  background: #f9fbff;
+  border: 1px solid #e4ecf7;
+  overflow: hidden;
+}
+
+.activity-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid #e1e7f0;
+  transition: background 0.25s;
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-item:hover {
+  background: #eef5ff;
+}
+
+.activity-item .text {
+  color: #2d3748;
+  font-size: 1rem;
+}
+
+.activity-item .time {
+  font-weight: 600;
+  color: #2563eb;
+}
+
+
+.quick-links {
+  margin-top: 35px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.quick-btn {
+  background: #2ecc71;
+  padding: 12px 22px;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.quick-btn:hover {
+  background: #27ae60;
+  transform: translateY(-3px);
+}
+
+.quick-btn:active {
+  transform: scale(0.97);
+}
+
+.profile-btn {
+  margin-right: 15px; 
+}
+
+
+
+.profile-btn,
+.settings-btn {
+  padding: 12px 26px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  text-transform: uppercase;
+  transition: 0.3s ease all; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); 
+}
+
+/* Profile button styling */
+.profile-btn {
+  background: linear-gradient(135deg, #3498db, #6a82fb); 
+}
+
+.profile-btn:hover {
+  background: linear-gradient(135deg, #6a82fb, #3498db);  
+  transform: translateY(-3px) scale(1.05); 
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* Settings button styling */
+.settings-btn {
+  background: linear-gradient(135deg, #60f63b, #94e622); 
+}
+
+.settings-btn:hover {
+  background: linear-gradient(135deg, #60f63b, #94e622); 
+  transform: translateY(-3px) scale(1.05); 
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}

@@ -1,0 +1,171 @@
+/* ----------------------------------------- */
+/*            GLOBAL RESET                   */
+/* ----------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* ----------------------------------------- */
+/*            MAIN DASHBOARD WRAPPER         */
+/* ----------------------------------------- */
+.dashboard-container {
+  max-width: 1000px;
+  margin: 45px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f0f0f0;
+}
+
+/* ----------------------------------------- */
+/*              HEADER SECTION               */
+/* ----------------------------------------- */
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.dashboard-header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1d3557;
+}
+
+.dashboard-header p {
+  font-size: 1.05rem;
+  margin-top: 6px;
+  color: #4a5568;
+}
+
+/* ----------------------------------------- */
+/*               QUICK STATS                 */
+/* ----------------------------------------- */
+.stats {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.stat-card {
+  flex: 1;
+  background: #f0f7ff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #dbe9ff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 120, 255, 0.18);
+}
+
+.stat-card h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.stat-number {
+  font-size: 2rem;
+  margin-top: 8px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+/* ----------------------------------------- */
+/*            APPOINTMENTS LIST              */
+/* ----------------------------------------- */
+.appointments {
+  margin-top: 25px;
+}
+
+.appointments h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1d3557;
+  margin-bottom: 16px;
+}
+
+.appointment-list {
+  list-style: none;
+  background: #f9fbff;
+  border-radius: 10px;
+  border: 1px solid #e4ecf7;
+  overflow: hidden;
+}
+
+.appointment-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid #e1e7f0;
+  transition: background 0.25s;
+}
+
+.appointment-item:last-child {
+  border-bottom: none;
+}
+
+.appointment-item:hover {
+  background: #eef5ff;
+}
+
+.appointment-item .time {
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.appointment-item .patient-name {
+  font-size: 1rem;
+  color: #2d3748;
+}
+
+/* ----------------------------------------- */
+/*                ACTION BUTTONS             */
+/* ----------------------------------------- */
+.actions {
+  margin-top: 35px;
+
+  /* Flexbox container so buttons align horizontally */
+  display: flex;
+  justify-content: center;
+  gap: 20px;   /* space between buttons */ /* 🌟 space between action buttons */ 
+}
+
+/* Base style for all action buttons */
+.action-btn {
+  background: #2ecc71;
+  border: none;
+  padding: 12px 22px;
+  font-size: 1rem;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.action-btn:hover {
+  background: #27ae60;
+  transform: translateY(-3px);
+}
+
+.action-btn:active {
+  transform: scale(0.97);
+}
+
+/* Optional different color for Settings button */
+.settings-btn {
+  background: #2ecc71;
+}
+
+.settings-btn:hover {
+  background: #27ae60;
+}

@@ -1,15 +1,62 @@
 <div class="home-container">
-  <h1>Welcome to Our Angular App! 🌟</h1>
-  <p>This is the home page. Enjoy browsing around! 😎</p>
 
-  
-  <img src="Images\Screenshot 2025-09-08 124242.png" alt="Home Image" class="home-image">
+  <!-- Hero / Welcome Section -->
+  <section class="hero">
+    <h1>Welcome to Our Clinic 🌿</h1>
+    <p>Your health is our priority. Reliable, compassionate care for you and your family.</p>
+    <img
+      src="/Images/Screenshot 2025-09-08 124242.png"
+      alt="Clinic interior showing staff and patients"
+      class="home-image">
+  </section>
 
-  <ul>
-    <li>Angular</li>
-    <li>TypeScript</li>
-    <li>Components</li>
-    <li>Services</li>
-  </ul>
+  <!-- What We Offer / Core Services -->
+  <section class="services">
+    <h2>What We Offer</h2>
+    <ul class="service-list">
+      <li>General Health Check-ups</li>
+      <li>Specialist Consultations</li>
+      <li>Diagnostic Tests & Lab Services</li>
+      <li>Child & Family Healthcare</li>
+      <li>Preventive Care & Vaccinations</li>
+    </ul>
+  </section>
+
+  <!-- Why Choose Us / Highlights -->
+  <section class="highlights">
+    <h2>Why Choose Our Clinic?</h2>
+    <div class="highlight-list">
+      <div class="highlight-item">
+        <h3>Experienced & Caring Staff</h3>
+        <p>Qualified doctors and support staff dedicated to your well-being.</p>
+      </div>
+      <div class="highlight-item">
+        <h3>Modern Equipment</h3>
+        <p>State-of-the-art diagnostics and treatment facilities.</p>
+      </div>
+      <div class="highlight-item">
+        <h3>Comfortable Environment</h3>
+        <p>A clean, friendly and welcoming atmosphere for all patients.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call To Action -->
+  <section class="cta">
+    <a routerLink="/dashboard" class="cta-button">Go to Dashboard</a>
+  </section>
+
+  <!-- Bottom Links for navigation -->
+  <div class="bottom-links">
+    <a routerLink="hero">Hero Section</a>
+    <a routerLink="services">Services Section</a>
+  </div>
+
+  <!-- Outlet for child routes -->
+  <router-outlet></router-outlet>
+
 </div>
 
+<footer>
+  &copy; 2025 Our Clinic. All rights reserved.
+</footer>

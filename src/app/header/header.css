@@ -1,76 +1,149 @@
-/* Header styling */
+/* ----------------------------------------- */
+/*                 GLOBAL RESET              */
+/* ----------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* ----------------------------------------- */
+/*               HEADER STYLES                */
+/* ----------------------------------------- */
 .site-header {
-  background-color: #1e1e1e;
-  color: #fff;
-  padding: 12px 0;
-  font-family: Arial, sans-serif;
-  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  width: 100%;
+  background-color: #1d3557; /* Lighter blue */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s ease;
+  padding: 8px 0;
 }
 
-/* Navbar container */
+/* ----------------------------------------- */
+/*              NAVBAR CONTAINER              */
+/* ----------------------------------------- */
 .navbar {
-  width: 90%;
+  max-width: 1200px;
   margin: auto;
+  padding: 12px 30px;
   display: flex;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
 }
 
-/* Brand logo */
+/* ----------------------------------------- */
+/*                  BRAND / LOGO              */
+/* ----------------------------------------- */
+.navbar-brand {
+  margin-right: auto; /* Keeps logo on the left */
+}
+
 .brand-logo {
-  font-size: 24px;
-  font-weight: bold;
+  font-size: 2rem; /* Bigger and more prominent */
+  font-weight: 800;
+  color: #ffffff; /* White text */
   text-decoration: none;
-  color: #fff;
+  letter-spacing: 1.2px;
+  transition: color 0.3s ease, transform 0.3s ease;
 }
 
 .brand-logo:hover {
-  opacity: 0.8;
+  color: #e0f7ff;
+  transform: translateY(-2px);
 }
 
-/* Menu list */
+/* ----------------------------------------- */
+/*                NAVIGATION MENU             */
+/* ----------------------------------------- */
 .navbar-menu {
   display: flex;
   list-style: none;
-  gap: 25px;
-  margin: 0;
-  padding: 0;
+  gap: 2.5rem; /* More spacing between links */
+  margin-left: auto; /* Push menu links to the right */
 }
 
-/* Menu links */
 .navbar-menu a {
-  color: #fff;
   text-decoration: none;
-  font-size: 16px;
-  padding-bottom: 4px;
-  transition: 0.3s;
+  font-size: 1.15rem; /* Slightly bigger text */
+  font-weight: 600; /* Bold for emphasis */
+  color: #ffffff; /* White text */
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
 
-/* Hover effect */
 .navbar-menu a:hover {
-  color: #4dabf7;
+  color: #1d3557; /* Blue text on hover */
+  background: #ffffff; /* White background on hover */
+  transform: translateY(-2px);
 }
 
-/* Active route highlight */
+/* ACTIVE LINK */
 .active {
-  border-bottom: 2px solid #4dabf7;
-  color: #4dabf7 !important;
+  color: #4da6ff; /* Blue text for active link */
+  background-color: #ffffff; /* White background */
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
-/* Right side actions area */
+/* ----------------------------------------- */
+/*               NAVBAR ACTIONS               */
+/* ----------------------------------------- */
 .navbar-actions {
   display: flex;
-  gap: 15px;
+  align-items: center;
+  gap: 1.5rem;
 }
 
-/* Responsive for mobiles */
+/* OPTIONAL BUTTON STYLES */
+.navbar-actions .btn {
+  padding: 10px 22px;
+  background: #ffffff;
+  color: #1d3557;
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 22px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.25s, color 0.25s;
+}
+
+.navbar-actions .btn:hover {
+  background: #e6f2ff;
+  transform: translateY(-2px);
+  color: #1d3557;
+}
+
+/* ----------------------------------------- */
+/*                 RESPONSIVE                 */
+/* ----------------------------------------- */
 @media (max-width: 768px) {
   .navbar {
     flex-direction: column;
-    gap: 10px;
+    align-items: flex-start;
+    gap: 15px;
   }
 
   .navbar-menu {
-    gap: 15px;
+    flex-direction: column;
+    width: 100%;
+    gap: 14px;
+  }
+
+  .navbar-menu a {
+    width: 100%;
+    font-size: 1.1rem; /* Slightly smaller on mobile */
   }
 }
+
+/* Logo image size */
+.logo-image {
+  width: 200px;  /* Adjust as needed */
+  height: 200px; /* Keep it proportional */
+  margin-right: 10px; /* Space between logo and text */
+  vertical-align: middle;
+}
+

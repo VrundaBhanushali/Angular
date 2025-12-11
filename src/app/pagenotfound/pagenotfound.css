@@ -1,35 +1,78 @@
-.not-found-container {
+/* ----------------------------------------- */
+/*          PAGE NOT FOUND WRAPPER           */
+/* ----------------------------------------- */
+.pagenotfound-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #f0f9ff, #dbeafe);
+  font-family: "Inter", Arial, sans-serif;
   text-align: center;
-  margin-top: 100px;
-  font-family: Arial, sans-serif;
+  padding: 20px;
 }
 
-.not-found-container h1 {
-  font-size: 80px;
+/* Content box */
+.content {
+  max-width: 500px;
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e0e7ff;
+}
+
+.content h1 {
+  font-size: 6rem;
+  font-weight: 700;
+  color: #1d3557;
   margin-bottom: 10px;
 }
 
-.not-found-container h2 {
-  font-size: 28px;
-  margin-bottom: 10px;
-  color: #555;
+.content h2 {
+  font-size: 2rem;
+  color: #1d3557;
+  margin-bottom: 15px;
 }
 
-.not-found-container p {
-  color: #777;
-  margin-bottom: 20px;
+.content p {
+  font-size: 1.1rem;
+  color: #4a5568;
+  margin-bottom: 25px;
 }
 
-button {
-  padding: 10px 20px;
-  border: none;
-  background-color: #1976d2;
-  color: white;
-  font-size: 16px;
-  cursor: pointer;
-  border-radius: 5px;
+/* Home Button */
+.home-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 25px;
+  border-radius: 8px;
+  transition: background 0.25s ease, transform 0.25s ease;
 }
 
-button:hover {
-  background-color: #125aa0;
+.home-btn:hover {
+  background: #1e40af;
+  transform: translateY(-3px);
+}
+
+.home-btn:active {
+  transform: scale(0.97);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .content h1 {
+    font-size: 4.5rem;
+  }
+
+  .content h2 {
+    font-size: 1.6rem;
+  }
+
+  .content p {
+    font-size: 1rem;
+  }
 }

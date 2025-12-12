@@ -13,20 +13,23 @@
     <div class="details-box">
       <div class="detail-item">
         <h3>📍 Address</h3>
-        <p>123 Health Street, Wellness City, India</p>
+        <p>{{address}}</p>
       </div>
 
       <div class="detail-item">
         <h3>📞 Phone</h3>
-        <p>+91 98765 43210</p>
+        <p>{{username}}</p>
       </div>
 
       <div class="detail-item">
         <h3>📧 Email</h3>
-        <p>clinic.support@gmail.com</p>
+        <p> {{ email }} </p>
       </div>
     </div>
   </section>
+  <marquee><p>{{name}}</p></marquee> 
+
+  <img [src]="imageUrl" width="100px" height="100px" >
 
   <!-- Contact Form Section -->
   <section class="contact-form">
@@ -34,26 +37,26 @@
 
     <form>
       <div class="form-group">
-        <label>Your Name</label>
-        <input type="text" placeholder="Enter your name">
+        <label>Your Phone Number</label>
+        <input type="text" placeholder="Enter your name" [(ngModel)]="username" [ngModelOptions]="{standalone: true}">
       </div>
 
       <div class="form-group">
         <label>Your Email</label>
-        <input type="email" placeholder="Enter your email">
+        <input type="email" placeholder="Enter your email" [(ngModel)]="email"  [ngModelOptions]="{standalone: true}">
       </div>
 
       <div class="form-group">
-        <label>Your Message</label>
-        <textarea rows="4" placeholder="Write your message"></textarea>
+        <label>Your Address</label>
+        <textarea rows="4" placeholder="Write your Address" [(ngModel)]="address"  [ngModelOptions]="{standalone: true}"></textarea>
       </div>
-
       <button type="submit" class="send-btn">Send Message</button>
+    
     </form>
   </section>
 
 </div>
-
+<p>{{ Name() }}</p>
 <footer>
   &copy; 2025 Our Clinic. All rights reserved.
 </footer>

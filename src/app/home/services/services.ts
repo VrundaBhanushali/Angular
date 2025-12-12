@@ -7,7 +7,7 @@ import { Component } from '@angular/core';
   styleUrl: './services.css',
 })
 export class Services {
- services = [
+ services: string[] = [
     'General Health Check-ups',
     'Specialist Consultations',
     'Diagnostic Tests & Lab Services',
